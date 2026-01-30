@@ -1,0 +1,5 @@
+{
+  "name": "Trust-Aware Migrant Service Dashboard",
+  "description": "An administrative research dashboard for visualizing AI-summarized migrant service interactions with a focus on trust, privacy, and inclusive design.",
+  "requestFramePermissions": []
+}
